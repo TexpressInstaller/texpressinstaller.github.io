@@ -1,0 +1,71 @@
+/* Fonts */
+@font-face {
+  font-family: "Korolev Condensed";
+  src: url("./fonts/korolev-condensed-medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Korolev Condensed";
+  src: url("./fonts/korolev-condensed-bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Design Tokens */
+:root {
+  --color-bg: #ffffff;
+  --color-text: #000000;
+  --color-accent: #f2731d;
+  --font-family: "Korolev Condensed", Arial, sans-serif;
+
+  /* Type scale
+     Titles:   Bold (700),   42pt / 51 leading
+     Subheads: Bold (700),   32pt / 41 leading
+     Buttons:  Bold (700),   32pt / 41 leading
+     Body:     Medium (500), 22pt / 31 leading */
+  --font-title: 700 42px/51px var(--font-family);
+  --font-subhead: 700 32px/41px var(--font-family);
+  --font-button: 700 32px/41px var(--font-family);
+  --font-body: 500 22px/31px var(--font-family);
+}
+
+/* Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-family: var(--font-family);
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
