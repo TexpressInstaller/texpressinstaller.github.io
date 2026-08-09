@@ -6,6 +6,23 @@
         Ready to get started? Reach out and we will schedule your professional
         trampoline installation.
       </p>
+
+      <dl class="contact-list">
+        <div class="contact-item">
+          <dt class="contact-label">Phone</dt>
+          <dd class="contact-value">
+            <a class="contact-link" href="tel:+14698857446">(469) 885-7446</a>
+          </dd>
+        </div>
+        <div class="contact-item">
+          <dt class="contact-label">Email</dt>
+          <dd class="contact-value">
+            <a class="contact-link" href="mailto:TexpressInstalls@Outlook.com">
+              TexpressInstalls@Outlook.com
+            </a>
+          </dd>
+        </div>
+      </dl>
     </div>
   </section>
 </template>
@@ -28,5 +45,37 @@
 .page-body {
   font: var(--font-body);
   max-width: 720px;
+}
+
+.contact-list {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.contact-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.contact-label {
+  font: var(--font-subhead);
+  color: var(--color-accent);
+}
+
+.contact-value {
+  margin: 0;
+}
+
+.contact-link {
+  font: var(--font-body);
+  color: var(--color-text);
+  transition: color 0.2s ease;
+}
+
+.contact-link:hover {
+  color: var(--color-accent);
 }
 </style>
