@@ -50,6 +50,12 @@ const services: Service[] = [
     description:
       "Install for any and all accessories on your already installed Springfree Trampoline.",
   },
+  {
+    name: "Damage Assessment",
+    price: "$60",
+    description:
+      "I will identify any issues that your trampoline has and make a detailed report for you to review."
+  }
 ];
 </script>
 
