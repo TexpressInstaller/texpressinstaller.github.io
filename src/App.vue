@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import NavHeader from "@/components/NavHeader.vue";
+import NavFooter from "@/components/NavFooter.vue";
 </script>
 
 <template>
@@ -8,6 +9,7 @@ import NavHeader from "@/components/NavHeader.vue";
     <main>
       <RouterView />
     </main>
+    <NavFooter />
   </div>
 </template>
 

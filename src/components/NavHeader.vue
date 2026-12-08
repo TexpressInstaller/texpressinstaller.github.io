@@ -74,4 +74,22 @@ import { RouterLink } from "vue-router";
   background-color: #d4621a;
   color: var(--color-bg);
 }
+
+@media (max-width: 768px) {
+  .header-inner {
+    flex-direction: column;
+    gap: 12px;
+    padding: 12px 16px;
+  }
+
+  .nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav-link {
+    font-size: 16px;
+    padding: 8px 14px;
+  }
+}
 </style>
