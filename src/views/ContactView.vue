@@ -72,6 +72,7 @@
 .contact-link {
   font: var(--font-body);
   color: var(--color-text);
+  overflow-wrap: anywhere;
   transition: color 0.2s ease;
 }
 

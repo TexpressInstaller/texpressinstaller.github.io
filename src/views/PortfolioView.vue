@@ -147,7 +147,7 @@ onUnmounted(() => {
   padding: 0;
   margin: 0;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
   gap: 24px;
 }
 
@@ -238,5 +238,26 @@ onUnmounted(() => {
   transform: translateX(-50%);
   font: var(--font-body);
   color: #ffffff;
+}
+
+@media (max-width: 600px) {
+  .lightbox-nav {
+    font-size: 40px;
+    padding: 8px;
+  }
+
+  .lightbox-prev {
+    left: 4px;
+  }
+
+  .lightbox-next {
+    right: 4px;
+  }
+
+  .lightbox-close {
+    font-size: 32px;
+    top: 8px;
+    right: 12px;
+  }
 }
 </style>

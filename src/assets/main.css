@@ -33,6 +33,15 @@
   --font-body: 500 22px/31px var(--font-family);
 }
 
+@media (max-width: 600px) {
+  :root {
+    --font-title: 700 32px/41px var(--font-family);
+    --font-subhead: 700 26px/33px var(--font-family);
+    --font-button: 700 26px/33px var(--font-family);
+    --font-body: 500 18px/26px var(--font-family);
+  }
+}
+
 /* Reset */
 *,
 *::before,
