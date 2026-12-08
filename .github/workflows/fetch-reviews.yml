@@ -1,0 +1,62 @@
+name: Fetch Airtasker reviews
+
+on:
+  # Nightly at midnight UTC (GitHub schedules are best-effort and may run late)
+  schedule:
+    - cron: "0 0 * * *"
+  # Allows manual runs from the Actions tab
+  workflow_dispatch:
+
+permissions:
+  contents: write # needed to commit reviews.json back to the repo
+
+concurrency:
+  group: reviews
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Install Chromium
+        run: pnpm exec playwright install --with-deps chromium
+
+      - name: Scrape reviews
+        run: node scripts/fetch-reviews.mjs
+
+      - name: Upload debug HTML
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reviews-debug
+          path: reviews-debug.html
+          if-no-files-found: ignore
+
+      - name: Commit updated reviews
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/reviews.json
+          if git diff --cached --quiet; then
+            echo "No new reviews"
+          else
+            git commit -m "Update Airtasker reviews"
+            git push
+          fi

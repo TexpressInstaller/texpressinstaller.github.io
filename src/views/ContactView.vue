@@ -17,8 +17,8 @@
         <div class="contact-item">
           <dt class="contact-label">Email</dt>
           <dd class="contact-value">
-            <a class="contact-link" href="mailto:TexpressInstalls@Outlook.com">
-              TexpressInstalls@Outlook.com
+            <a class="contact-link" href="mailto:texpressinstalls@outlook.com">
+              texpressinstalls@outlook.com
             </a>
           </dd>
         </div>
