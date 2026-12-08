@@ -11,7 +11,7 @@ import { RouterLink } from "vue-router";
 
       <nav class="nav">
         <RouterLink to="/" class="nav-link">Home</RouterLink>
-        <RouterLink to="/about" class="nav-link">About</RouterLink>
+        <RouterLink to="/portfolio" class="nav-link">Portfolio</RouterLink>
         <RouterLink to="/services" class="nav-link">Services</RouterLink>
         <RouterLink to="/testimonials" class="nav-link">Testimonials</RouterLink>
         <RouterLink to="/contact" class="nav-link">Contact</RouterLink>

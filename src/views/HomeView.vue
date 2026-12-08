@@ -7,10 +7,25 @@ import { RouterLink } from "vue-router";
     <div class="hero-inner">
       <div class="hero-content">
         <h1 class="hero-title">
-          Trusted Experience<br />Peace of Mind
+          Trusted Experience
         </h1>
-        <p class="hero-subtitle">
-          Placeholder text, placeholder text, placeholder text, placeholder text, placeholder text, placeholder text, placeholder text, placeholder text, placeholder text, placeholder text, placeholder text, placeholder text, placeholder text, placeholder text
+        <p class="page-body">
+          Finding someone who can properly service your Springfree Trampoline can
+          be a challenge, especially when it comes to finding third party
+          contractors.
+        </p>
+        <br />
+        <p class="page-body">
+          At Texpress Installs I guarantee professional experience
+          and peace of mind, as I have worked personally for Springfree Trampoline
+          as their Lead Installer and have handled hundreds of Springfree
+          Trampolines.
+        </p>
+        <br />
+        <p class="page-body">
+          From the 6ft x 6ft Mini Round Trampoline to the 12ft x 19ft
+          Jumbo Oval Trampoline, I have the necessary experience to properly
+          service your Springfree Trampoline.
         </p>
         <RouterLink to="/services" class="hero-cta">
           My Services
@@ -53,15 +68,15 @@ import { RouterLink } from "vue-router";
   margin-bottom: 24px;
 }
 
-.hero-subtitle {
+.page-body {
   font: var(--font-body);
   color: var(--color-text);
   max-width: 520px;
-  margin-bottom: 32px;
 }
 
 .hero-cta {
   display: inline-block;
+  margin-top: 16px;
   background-color: var(--color-accent);
   color: var(--color-bg);
   font: var(--font-button);
