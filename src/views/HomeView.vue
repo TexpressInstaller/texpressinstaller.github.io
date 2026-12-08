@@ -29,15 +29,17 @@ import { RouterLink } from "vue-router";
 
 <style scoped>
 .hero {
+  flex: 1;
+  display: flex;
   background-color: var(--color-bg);
 }
 
 .hero-inner {
+  flex: 1;
   display: flex;
   align-items: center;
   max-width: 1200px;
   margin: 0 auto;
-  min-height: calc(100vh - 73px);
 }
 
 .hero-content {
@@ -89,7 +91,6 @@ import { RouterLink } from "vue-router";
 @media (max-width: 768px) {
   .hero-inner {
     flex-direction: column;
-    min-height: auto;
   }
 
   .hero-content {

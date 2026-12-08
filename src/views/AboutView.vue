@@ -27,15 +27,17 @@
 
 <style scoped>
 .about {
+  flex: 1;
+  display: flex;
   background-color: var(--color-bg);
 }
 
 .about-inner {
+  flex: 1;
   display: flex;
   align-items: center;
   max-width: 1200px;
   margin: 0 auto;
-  min-height: calc(100vh - 73px);
 }
 
 .about-content {
@@ -73,7 +75,6 @@
 @media (max-width: 768px) {
   .about-inner {
     flex-direction: column;
-    min-height: auto;
   }
 
   .about-content {
