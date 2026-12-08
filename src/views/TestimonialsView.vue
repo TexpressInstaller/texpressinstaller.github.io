@@ -28,6 +28,16 @@ function formatDate(iso: string | null): string {
   <section class="page">
     <div class="page-inner">
       <h1 class="page-title">Testimonials</h1>
+      <p class="page-quip">
+        Verified reviews from my
+        <a
+          class="quip-link"
+          href="https://www.airtasker.com/users/0e0b158a33f0-p-34299773"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Airtasker profile</a
+        >!
+      </p>
 
       <p v-if="items.length === 0" class="page-body">
         Reviews from past clients are on the way. Check back soon to hear from
@@ -44,7 +54,7 @@ function formatDate(iso: string | null): string {
           </div>
           <p class="review-text">{{ review.text }}</p>
           <p class="review-date">
-            {{ [formatDate(review.date), review.task, "via Airtasker"].filter(Boolean).join(" · ") }}
+            {{ [formatDate(review.date), review.task].filter(Boolean).join(" · ") }}
           </p>
         </li>
       </ul>
@@ -64,7 +74,21 @@ function formatDate(iso: string | null): string {
 
 .page-title {
   font: var(--font-title);
+  margin-bottom: 16px;
+}
+
+.page-quip {
+  font: var(--font-body);
   margin-bottom: 32px;
+}
+
+.quip-link {
+  color: var(--color-accent);
+  transition: color 0.2s ease;
+}
+
+.quip-link:hover {
+  color: #d4621a;
 }
 
 .page-body {

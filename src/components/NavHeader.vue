@@ -6,7 +6,7 @@ import { RouterLink } from "vue-router";
   <header class="header">
     <div class="header-inner">
       <RouterLink to="/" class="logo">
-        <img class="logo-img" src="@/assets/logo.png" alt="teXpress Installer" />
+        <img class="logo-img" src="@/assets/logo.png" alt="teXpress Installs" />
       </RouterLink>
 
       <nav class="nav">
